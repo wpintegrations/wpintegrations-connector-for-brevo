@@ -13,7 +13,10 @@ use WPIntegrations\BrevoConnector\Integrations\Registry;
 use WPIntegrations\BrevoConnector\Integrations\Triggers\ContactForm7\ContactForm7Trigger;
 use WPIntegrations\BrevoConnector\Integrations\Triggers\Elementor\ElementorTrigger;
 use WPIntegrations\BrevoConnector\Integrations\Triggers\FluentForms\FluentFormsTrigger;
+use WPIntegrations\BrevoConnector\Integrations\Triggers\Formidable\FormidableTrigger;
+use WPIntegrations\BrevoConnector\Integrations\Triggers\Forminator\ForminatorTrigger;
 use WPIntegrations\BrevoConnector\Integrations\Triggers\GravityForms\GravityFormsTrigger;
+use WPIntegrations\BrevoConnector\Integrations\Triggers\NinjaForms\NinjaFormsTrigger;
 use WPIntegrations\BrevoConnector\Integrations\Triggers\WPForms\WPFormsTrigger;
 
 defined( 'ABSPATH' ) || exit;
@@ -30,6 +33,9 @@ final class IntegrationServiceProvider extends ServiceProvider {
 		$registry->add_trigger( $this->app->make( WPFormsTrigger::class ) );
 		$registry->add_trigger( $this->app->make( FluentFormsTrigger::class ) );
 		$registry->add_trigger( $this->app->make( GravityFormsTrigger::class ) );
+		$registry->add_trigger( $this->app->make( ForminatorTrigger::class ) );
+		$registry->add_trigger( $this->app->make( NinjaFormsTrigger::class ) );
+		$registry->add_trigger( $this->app->make( FormidableTrigger::class ) );
 		$registry->add_action( $this->app->make( BrevoAction::class ) );
 
 		/**

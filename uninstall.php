@@ -39,7 +39,7 @@ delete_option( 'wpi_brevo_recent_shapes' );
 
 // Transients: each form plugin's scan cache, plus Brevo attribute and list
 // caches swept by prefix (they are keyed by a hash of the API key).
-foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms' ) as $wpi_brevo_trigger ) {
+foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms', 'forminator', 'ninjaforms', 'formidable' ) as $wpi_brevo_trigger ) {
 	delete_transient( 'wpi_brevo_' . $wpi_brevo_trigger . '_forms' );
 }
 // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- uninstall cleanup.

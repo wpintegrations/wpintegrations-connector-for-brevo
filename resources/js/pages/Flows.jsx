@@ -62,7 +62,8 @@ const GROUP_LABELS = {
 }
 
 // Supported form plugins, named when none is active.
-const FORM_PLUGINS = 'Contact Form 7, Elementor Pro, WPForms, Fluent Forms or Gravity Forms'
+const FORM_PLUGINS =
+  'Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms'
 
 // What an empty option list means once the API key works: the account simply
 // has nothing of that kind yet.
@@ -286,15 +287,17 @@ export default function Flows({ meta, onChanged, onGoToSettings }) {
 
   // A field id is usually just a slug of its label ("Name" → "name"), so append
   // it only when it adds information: a hand-set key, or an ambiguous name.
-  // Generated ids — Gravity Forms and WPForms numbers ("2", "1.3") and the
-  // part ids of name and address fields ("names.first_name") — mean nothing
-  // to the user, so they show only to tell two same-named fields apart.
+  // Generated ids — Gravity Forms, WPForms, Ninja Forms and Formidable numbers
+  // ("2", "1.3"), Forminator's "email-1", and the part ids of name and address
+  // fields ("names.first_name") — mean nothing to the user, so they show only
+  // to tell two same-named fields apart.
   const fieldOptions = (() => {
     const slug = s =>
       String(s ?? '')
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '')
-    const generated = id => /^[\d.]+$/.test(id) || String(id).includes('.')
+    const generated = id =>
+      /^[\d.]+$/.test(id) || /^[a-z]+(-[a-z]+)*-\d+$/.test(id) || String(id).includes('.')
 
     const named = knownFields.map(f => ({ field: f, name: f.label || f.id }))
     const seen = new Set()

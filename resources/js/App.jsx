@@ -46,8 +46,8 @@ export default function App() {
             Form Connector for Brevo
           </h1>
           <p style={{ color: '#646970', marginTop: 0 }}>
-            Send form submissions from Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity
-            Forms to Brevo.
+            Send form submissions from Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity
+            Forms, Forminator, Ninja Forms and Formidable Forms to Brevo.
           </p>
           {error && <Alert type="error" message={error} showIcon style={{ marginBottom: 16 }} />}
           {!meta && !error ? (

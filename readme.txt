@@ -4,11 +4,11 @@ Tags: brevo, sendinblue, contact form 7, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms submissions to Brevo (formerly Sendinblue) as contacts.
+Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms and Formidable submissions to Brevo as contacts.
 
 == Description ==
 
@@ -21,13 +21,16 @@ Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms subm
 * WPForms (Lite and paid editions)
 * Fluent Forms
 * Gravity Forms
+* Forminator
+* Ninja Forms
+* Formidable Forms
 
 One plugin covers them all: each integration picks a form plugin, then a form, then the Brevo fields it fills.
 
 = Why this plugin =
 
 * **Field mapping screen** — map your form's fields to the Brevo contact's email, first name and last name. No renaming form fields to match Brevo.
-* **Name parts** — a WPForms, Fluent Forms or Gravity Forms name field offers first and last name separately, so they land in the right Brevo attributes.
+* **Name parts** — a WPForms, Fluent Forms, Gravity Forms, Forminator or Formidable name field offers first and last name separately, so they land in the right Brevo attributes.
 * **Lists** — add every contact from a form to one or more Brevo lists.
 * **Double opt-in** — Brevo emails a confirmation link and adds the person to your lists only after they click it. Pick the confirmation template from a list of your account's own double opt-in templates.
 * **Doesn't hold up your form** — on hosts running PHP-FPM or LiteSpeed (most of them), delivery happens after the visitor already has their confirmation, so a slow API doesn't slow your form down.
@@ -36,7 +39,7 @@ One plugin covers them all: each integration picks a form plugin, then a form, t
 
 = What this free version includes =
 
-* Unlimited integrations, across all five form plugins
+* Unlimited integrations, across all eight form plugins
 * Email, first name (FIRSTNAME) and last name (LASTNAME) mapping
 * Create contacts, or update the ones that already exist, identified by email
 * Add contacts to any number of Brevo lists
@@ -69,7 +72,7 @@ The bundle includes these open-source libraries:
 * Ant Design 5.29.3 (MIT) — [github.com/ant-design/ant-design](https://github.com/ant-design/ant-design)
 * Ant Design Icons 5.6.1 (MIT) — [github.com/ant-design/ant-design-icons](https://github.com/ant-design/ant-design-icons)
 
-This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Brevo, Contact Form 7, Elementor, WPForms, Fluent Forms or Gravity Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
+This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Brevo, Contact Form 7, Elementor, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
 
 = Requirements =
 
@@ -135,7 +138,7 @@ The **Logs** tab shows every delivery with the full request and response.
 == Screenshots ==
 
 1. Start a new integration: Brevo is the destination.
-2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms or Gravity Forms.
+2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
 3. Choose the form whose submissions go to Brevo.
 4. Map email, first and last name, choose your Brevo lists and turn on double opt-in.
 5. Every integration in one list, switched on or off with a click.
@@ -143,6 +146,9 @@ The **Logs** tab shows every delivery with the full request and response.
 7. Settings: your Brevo API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
+
+= 1.1.0 =
+* New form plugins: Forminator, Ninja Forms and Formidable Forms.
 
 = 1.0.2 =
 * The Pro card on the Settings page now links to the plugin's own page on wpintegrations.net.
