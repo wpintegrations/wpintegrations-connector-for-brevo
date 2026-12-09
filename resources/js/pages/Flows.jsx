@@ -31,6 +31,7 @@ import {
 import { api } from '../api'
 import { formatDate } from '../format'
 import BrandLoader from '../components/BrandLoader'
+import ProHint from '../components/ProHint'
 
 // Source sentinel: the row's typed value is sent verbatim.
 const STATIC_SOURCE = '_static'
@@ -1102,6 +1103,11 @@ export default function Flows({ meta, onChanged, onGoToSettings }) {
                 </>
               )}
             </Form.List>
+
+            <ProHint url={meta.pro_url} spot="field-map">
+              Map phone numbers for SMS and WhatsApp and your custom Brevo attributes, and send only when
+              the consent box is ticked.
+            </ProHint>
 
             {detailFlowFields.map(renderFlowField)}
           </div>
