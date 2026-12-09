@@ -8,11 +8,11 @@ Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms and Formidable submissions to Brevo as contacts.
+Send Contact Form 7, Elementor, WPForms, Fluent, Gravity, Forminator, Ninja and Formidable forms to Brevo (Sendinblue) contacts.
 
 == Description ==
 
-**WPIntegrations Form Connector for Brevo** adds every form submission to your Brevo contacts — from whichever form plugin your site uses — and puts the contact on the lists you choose.
+**WPIntegrations Form Connector for Brevo** adds every form submission to your Brevo (formerly Sendinblue) contacts — from whichever form plugin your site uses — and puts the contact on the lists you choose.
 
 = Supported form plugins =
 
