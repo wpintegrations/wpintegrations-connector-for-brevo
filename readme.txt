@@ -4,7 +4,7 @@ Tags: brevo, sendinblue, contact form 7, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,6 +145,9 @@ The **Logs** tab shows every delivery with the full request and response.
 6. Settings: your Brevo API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
+
+= 1.1.1 =
+* Tweak: a new integration now opens straight on the Form step, since Brevo is the only destination.
 
 = 1.1.0 =
 * New form plugins: Forminator, Ninja Forms and Formidable Forms.
