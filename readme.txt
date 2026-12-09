@@ -137,13 +137,12 @@ The **Logs** tab shows every delivery with the full request and response.
 
 == Screenshots ==
 
-1. Start a new integration: Brevo is the destination.
-2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
-3. Choose the form whose submissions go to Brevo.
-4. Map email, first and last name, choose your Brevo lists and turn on double opt-in.
-5. Every integration in one list, switched on or off with a click.
-6. The delivery log shows what reached Brevo.
-7. Settings: your Brevo API key, stored encrypted, and how long logs are kept.
+1. Start a new integration and pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
+2. Choose the form whose submissions go to Brevo.
+3. Map email, first and last name, choose your Brevo lists and turn on double opt-in.
+4. Every integration in one list, switched on or off with a click.
+5. The delivery log shows what reached Brevo.
+6. Settings: your Brevo API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
 
