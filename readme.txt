@@ -8,7 +8,7 @@ Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor, WPForms, Fluent, Gravity, Forminator, Ninja and Formidable forms to Brevo (Sendinblue) contacts.
+Connect WordPress forms to Brevo (Sendinblue): Contact Form 7, Elementor Pro, WPForms, Gravity, Fluent, Ninja Forms and more become contacts.
 
 == Description ==
 
@@ -98,6 +98,10 @@ No data is sent to WPIntegrations or any other third party. Brevo terms of use: 
 The full walkthrough, double opt-in included, is in the [getting-started guide](https://wpintegrations.net/docs/wordpress-forms-brevo-getting-started/).
 
 == Frequently Asked Questions ==
+
+= How do I connect Contact Form 7, WPForms or Gravity Forms to Brevo? =
+
+Add your Brevo API key on the Settings tab, create an integration, pick the form plugin and the form, then map the fields. Email is the only required field. Submit the form once and check the Logs tab. The steps are the same for Elementor Pro, Fluent Forms, Forminator, Ninja Forms and Formidable Forms.
 
 = Does it work with Sendinblue? =
 
