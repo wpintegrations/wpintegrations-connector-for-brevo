@@ -9,6 +9,7 @@ use WPIntegrations\BrevoConnector\Http\Controllers\ConnectionController;
 use WPIntegrations\BrevoConnector\Http\Controllers\FlowController;
 use WPIntegrations\BrevoConnector\Http\Controllers\LogController;
 use WPIntegrations\BrevoConnector\Http\Controllers\MetaController;
+use WPIntegrations\BrevoConnector\Http\Controllers\ReviewController;
 use WPIntegrations\BrevoConnector\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -30,6 +31,8 @@ return static function ( WPIntegrations\BrevoConnector\Http\Router $router ): vo
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

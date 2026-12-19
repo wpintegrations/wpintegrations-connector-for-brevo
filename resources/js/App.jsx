@@ -3,6 +3,7 @@ import { ConfigProvider, Tabs, Alert, App as AntApp } from 'antd'
 import { ApiOutlined, UnorderedListOutlined, SettingOutlined } from '@ant-design/icons'
 import { api, bootData } from './api'
 import BrandLoader from './components/BrandLoader'
+import ReviewRequest from './components/ReviewRequest'
 import Flows from './pages/Flows'
 import Logs from './pages/Logs'
 import Settings from './pages/Settings'
@@ -50,6 +51,7 @@ export default function App() {
             Forms, Forminator, Ninja Forms and Formidable Forms to Brevo.
           </p>
           {error && <Alert type="error" message={error} showIcon style={{ marginBottom: 16 }} />}
+          <ReviewRequest />
           {!meta && !error ? (
             <BrandLoader minHeight={320} />
           ) : (

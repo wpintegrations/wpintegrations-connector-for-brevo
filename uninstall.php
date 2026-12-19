@@ -36,6 +36,7 @@ delete_option( 'wpi_brevo_settings' );
 delete_option( 'wpi_brevo_version' );
 delete_option( 'wpi_brevo_migrations' );
 delete_option( 'wpi_brevo_recent_shapes' );
+delete_option( 'wpi_brevo_review_dismissed' );
 
 // Transients: each form plugin's scan cache, plus Brevo attribute and list
 // caches swept by prefix (they are keyed by a hash of the API key).
